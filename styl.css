@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial;
+  color: #222;
+  background-color: #f4f4f4;
+  line-height: 1.1;
+}
+
+.slajd {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 48px;
+  background-color: #ffffff;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 2.5rem;
+}
+
+.wstep {
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.srodek {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 20px 0 28px;
+}
+
+.obrazek-watroba {
+  width: 210px;
+  height: auto;
+}
+
+.obok p {
+  margin-top: 0;
+  line-height: 1.2;
+}
+
+.cytaty {
+  margin: 18px 0 0 0;
+  font-style: italic;
+}
+
+.cytaty p {
+  margin: 0 0 4px;
+  line-height: 1;
+}
+
+.cytaty footer {
+  font-style: normal;
+}
+
+.nauka p {
+  margin-bottom: 3px;
+}
+
+.nauka ul {
+  list-style-type: none;
+  margin: 0;
+  padding-left: 16px;
+}
+
+.nauka li {
+    list-style-type: "-"; 
+}
